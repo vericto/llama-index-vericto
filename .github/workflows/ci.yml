@@ -89,7 +89,7 @@ jobs:
         run: |
           set -euo pipefail
           asset=vericto-cli-x86_64-unknown-linux-musl.tar.xz
-          base="https://github.com/vericto/vericto-cli/releases/download/v$VERICTO_CLI_VERSION"
+          base="https://github.com/vericto/cli/releases/download/v$VERICTO_CLI_VERSION"
           dir="$RUNNER_TEMP/vericto-cli"
           mkdir -p "$dir"
           cd "$dir"

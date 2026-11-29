@@ -42,9 +42,9 @@ High-priority issues for this package include:
   parameter values sent to Vericto.
 
 Issues in the evaluation itself (a statement that got the wrong verdict) belong
-to [vericto-engine](https://github.com/vericto/vericto-engine/security); issues
+to [vericto-engine](https://github.com/vericto/engine/security); issues
 in the SDK's transport or offline process handling to
-[vericto-python](https://github.com/vericto/vericto-python/security).
+[vericto-python](https://github.com/vericto/python-sdk/security).
 
 ## Disclosure process
 
