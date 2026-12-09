@@ -6,6 +6,27 @@ All notable changes to this package are documented here. The format follows
 
 ## [Unreleased]
 
+### Fixed
+
+- **The CLA check can no longer leave a pull request waiting forever.** Since
+  2026-12-02 GitHub blocks `pull_request_target` by default in public
+  repositories, so the CLA run ended in `startup_failure`: no jobs, no logs,
+  and a required check that never reports does not fail a pull request, it
+  stalls it. `recheck` could not clear it either, because it only re-ran runs
+  whose conclusion was `failure`. The `recheck` path now publishes the `CLA`
+  commit status itself and re-runs `startup_failure`, `cancelled` and
+  `timed_out` runs as well.
+- `README.md` described `make lint` as ruff and mypy only; it also runs the
+  import-rule check, which is what fails first when an import is added in the
+  wrong place.
+
+### Added
+
+- `startup-failure-guard.yml`: a daily job that fails when any workflow run in
+  this repository ended in `startup_failure`, so a trigger the organisation's
+  Actions event policy does not allow is noticed the next day instead of after
+  days of silently blocked pull requests.
+
 ## [0.1.0] - 2026-11-16
 
 First release.

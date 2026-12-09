@@ -278,7 +278,7 @@ Limits, stated plainly:
 
 ```bash
 uv sync                                   # Python 3.11+, uv
-make lint                                 # ruff check, ruff format --check, mypy
+make lint                                 # import rules, ruff check, ruff format --check, mypy
 make test                                 # unit tests, no network
 make integration_test                     # against the real engine (see below)
 make build                                # sdist, wheel, twine check
